@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wavvy | Музыкальные рекомендации</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href=".//styles.css">
+</head>
+<body>
+    <header>
+        <a href="#" class="logo">
+            <i class="fas fa-music"></i>
+            <span>Wavvy</span>
+        </a>
+        <nav>
+            <ul>
+                <li><a href="#" class="active"><i class="fas fa-home"></i> Главная</a></li>
+                <li><a href="#"><i class="fas fa-heart"></i> Избранное</a></li>
+                <li><a href="#"><i class="fas fa-search"></i> Поиск</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+
+    <main>
+        <div class="container">
+            <h1><i class="fas fa-headphones"></i> Найди свою музыку</h1>
+            <p class="subtitle">Открой для себя новые треки через Last.fm рекомендации</p>
+            
+            <div class="search-box">
+                <input type="text" id="songInput" placeholder="Формат: Артист - Трек">
+                <button id="searchBtn"><i class="fas fa-search"></i> Найти</button>
+            </div>
+            
+            
+            <div class="results" id="results">
+                <div class="empty-state">
+                    <i class="fas fa-headphones fa-3x"></i>
+                    <p>Введите запрос в формате "Артист - Трек"</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="#">Политика</a>
+                <a href="#">Условия</a>
+                <a href="#">Контакты</a>
+            </div>
+            <div class="dev-info">
+                &copy; 2025 Разработано: <span>Korzhik Stepan</span> и <span>Sechko Anastasia</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src=".//script.js"></script>
+</body>
+</html>
